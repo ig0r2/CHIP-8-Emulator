@@ -10,6 +10,10 @@ A simple [CHIP-8](https://en.wikipedia.org/wiki/CHIP-8) interpreter written in C
 - 440 Hz beeper for sound
 - Resizable window
 
+## Download
+
+Prebuilt binaries for Windows (`.zip`) and Linux (`.tar.gz`) are on the [Releases](https://github.com/ig0r2/CHIP-8-Emulator/releases) page. Extract the archive and run `chip8.exe` on Windows or `./chip8` on Linux. The `roms` folder is included.
+
 ## Building
 
 Requirements:
